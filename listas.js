@@ -1,6 +1,1656 @@
 // Duvido — listas de 10. Gerado por juntar-listas.js; para corrigir uma lista, edite aqui mesmo.
 (typeof window !== 'undefined' ? window : globalThis).DUVIDO_LISTAS = [
  {
+  "t": "As 10 primeiras sedes da Copa do Mundo (1930 a 1974)",
+  "cat": "Esportes",
+  "itens": [
+   "Uruguai",
+   "Itália",
+   "França",
+   "Brasil",
+   "Suíça",
+   "Suécia",
+   "Chile",
+   "Inglaterra",
+   "México",
+   "Alemanha Ocidental / Alemanha"
+  ]
+ },
+ {
+  "t": "As 10 sedes da Copa do Mundo de 1982 a 2018",
+  "cat": "Esportes",
+  "itens": [
+   "Espanha",
+   "México",
+   "Itália",
+   "Estados Unidos / EUA",
+   "França",
+   "Coreia do Sul / Japão",
+   "Alemanha",
+   "África do Sul",
+   "Brasil",
+   "Rússia"
+  ],
+  "nota": "2002 foi sediada em conjunto por Coreia do Sul e Japão"
+ },
+ {
+  "t": "Os 10 primeiros países a sediar os Jogos Olímpicos de Verão",
+  "cat": "Esportes",
+  "itens": [
+   "Grécia",
+   "França",
+   "Estados Unidos / EUA",
+   "Reino Unido / Inglaterra",
+   "Suécia",
+   "Bélgica",
+   "Holanda / Países Baixos",
+   "Alemanha",
+   "Finlândia",
+   "Austrália"
+  ],
+  "nota": "De Atenas 1896 a Melbourne 1956"
+ },
+ {
+  "t": "As 10 cidades-sede das Olimpíadas de Verão de 1948 a 1984",
+  "cat": "Esportes",
+  "itens": [
+   "Londres",
+   "Helsinque",
+   "Melbourne",
+   "Roma",
+   "Tóquio",
+   "Cidade do México",
+   "Munique",
+   "Montreal",
+   "Moscou",
+   "Los Angeles"
+  ]
+ },
+ {
+  "t": "As 10 cidades-sede das Olimpíadas de Verão de 1988 a 2024",
+  "cat": "Esportes",
+  "itens": [
+   "Seul",
+   "Barcelona",
+   "Atlanta",
+   "Sydney",
+   "Atenas",
+   "Pequim",
+   "Londres",
+   "Rio de Janeiro",
+   "Tóquio",
+   "Paris"
+  ]
+ },
+ {
+  "t": "As 10 cidades-sede das Olimpíadas de Inverno de 1988 a 2022",
+  "cat": "Esportes",
+  "itens": [
+   "Calgary",
+   "Albertville",
+   "Lillehammer",
+   "Nagano",
+   "Salt Lake City",
+   "Turim",
+   "Vancouver",
+   "Sochi",
+   "PyeongChang",
+   "Pequim"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros países a sediar as Olimpíadas de Inverno",
+  "cat": "Esportes",
+  "itens": [
+   "França",
+   "Suíça",
+   "Estados Unidos / EUA",
+   "Alemanha",
+   "Noruega",
+   "Itália",
+   "Áustria",
+   "Japão",
+   "Iugoslávia",
+   "Canadá"
+  ],
+  "nota": "De Chamonix 1924 a Calgary 1988"
+ },
+ {
+  "t": "As 10 primeiras cidades-sede dos Jogos Pan-Americanos",
+  "cat": "Esportes",
+  "itens": [
+   "Buenos Aires",
+   "Cidade do México",
+   "Chicago",
+   "São Paulo",
+   "Winnipeg",
+   "Cali",
+   "San Juan",
+   "Caracas",
+   "Indianápolis",
+   "Havana"
+  ],
+  "nota": "1951 a 1991; Cidade do México sediou duas vezes"
+ },
+ {
+  "t": "As 10 seleções filiadas à Conmebol",
+  "cat": "Esportes",
+  "itens": [
+   "Argentina",
+   "Bolívia",
+   "Brasil",
+   "Chile",
+   "Colômbia",
+   "Equador",
+   "Paraguai",
+   "Peru",
+   "Uruguai",
+   "Venezuela"
+  ]
+ },
+ {
+  "t": "Os 10 jogadores com duas ou mais Bolas de Ouro",
+  "cat": "Esportes",
+  "itens": [
+   "Lionel Messi / Messi",
+   "Cristiano Ronaldo",
+   "Johan Cruyff",
+   "Michel Platini",
+   "Marco van Basten",
+   "Alfredo Di Stéfano",
+   "Franz Beckenbauer",
+   "Kevin Keegan",
+   "Karl-Heinz Rummenigge",
+   "Ronaldo Fenômeno / Ronaldo"
+  ],
+  "nota": "Bola de Ouro da France Football; até 2025"
+ },
+ {
+  "t": "Os 10 primeiros jogadores a ganhar a Bola de Ouro",
+  "cat": "Esportes",
+  "itens": [
+   "Stanley Matthews",
+   "Alfredo Di Stéfano",
+   "Raymond Kopa",
+   "Luis Suárez (espanhol)",
+   "Omar Sívori",
+   "Josef Masopust",
+   "Lev Yashin",
+   "Denis Law",
+   "Eusébio",
+   "Bobby Charlton"
+  ],
+  "nota": "De 1956 a 1966"
+ },
+ {
+  "t": "Os 10 vencedores da Bola de Ouro de 1970 a 1986",
+  "cat": "Esportes",
+  "itens": [
+   "Gerd Müller",
+   "Johan Cruyff",
+   "Franz Beckenbauer",
+   "Oleg Blokhin",
+   "Allan Simonsen",
+   "Kevin Keegan",
+   "Karl-Heinz Rummenigge",
+   "Paolo Rossi",
+   "Michel Platini",
+   "Igor Belanov"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores da Bola de Ouro nos anos 90 (1990 a 1999)",
+  "cat": "Esportes",
+  "itens": [
+   "Lothar Matthäus",
+   "Jean-Pierre Papin",
+   "Marco van Basten",
+   "Roberto Baggio",
+   "Hristo Stoichkov",
+   "George Weah",
+   "Matthias Sammer",
+   "Ronaldo Fenômeno / Ronaldo",
+   "Zinedine Zidane",
+   "Rivaldo"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores da Bola de Ouro de 2000 a 2009",
+  "cat": "Esportes",
+  "itens": [
+   "Luís Figo",
+   "Michael Owen",
+   "Ronaldo Fenômeno / Ronaldo",
+   "Pavel Nedvěd",
+   "Andriy Shevchenko",
+   "Ronaldinho Gaúcho / Ronaldinho",
+   "Fabio Cannavaro",
+   "Kaká",
+   "Cristiano Ronaldo",
+   "Lionel Messi / Messi"
+  ]
+ },
+ {
+  "t": "Os 10 eleitos Melhor Jogador do Mundo pela FIFA de 1991 a 2004",
+  "cat": "Esportes",
+  "itens": [
+   "Lothar Matthäus",
+   "Marco van Basten",
+   "Roberto Baggio",
+   "Romário",
+   "George Weah",
+   "Ronaldo Fenômeno / Ronaldo",
+   "Zinedine Zidane",
+   "Rivaldo",
+   "Luís Figo",
+   "Ronaldinho Gaúcho / Ronaldinho"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Prêmio Puskás da FIFA de 2009 a 2018",
+  "cat": "Esportes",
+  "itens": [
+   "Cristiano Ronaldo",
+   "Hamit Altıntop",
+   "Neymar",
+   "Miroslav Stoch",
+   "Zlatan Ibrahimović",
+   "James Rodríguez",
+   "Wendell Lira",
+   "Mohd Faiz Subri",
+   "Olivier Giroud",
+   "Mohamed Salah"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores da Bola de Ouro da Copa do Mundo de 1982 a 2018",
+  "cat": "Esportes",
+  "itens": [
+   "Paolo Rossi",
+   "Diego Maradona / Maradona",
+   "Salvatore Schillaci",
+   "Romário",
+   "Ronaldo Fenômeno / Ronaldo",
+   "Oliver Kahn",
+   "Zinedine Zidane",
+   "Diego Forlán",
+   "Lionel Messi / Messi",
+   "Luka Modrić"
+  ],
+  "nota": "Melhor jogador de cada Copa"
+ },
+ {
+  "t": "Os 10 primeiros clubes distintos campeões do Brasileirão (desde 1971)",
+  "cat": "Esportes",
+  "itens": [
+   "Atlético Mineiro",
+   "Palmeiras",
+   "Vasco",
+   "Internacional",
+   "São Paulo",
+   "Guarani",
+   "Flamengo",
+   "Grêmio",
+   "Fluminense",
+   "Coritiba"
+  ],
+  "nota": "De 1971 a 1985; sem Taça Brasil e Robertão"
+ },
+ {
+  "t": "Os 10 primeiros clubes distintos campeões da Copa do Brasil",
+  "cat": "Esportes",
+  "itens": [
+   "Grêmio",
+   "Flamengo",
+   "Criciúma",
+   "Internacional",
+   "Cruzeiro",
+   "Corinthians",
+   "Palmeiras",
+   "Juventude",
+   "Santo André",
+   "Paulista"
+  ],
+  "nota": "De 1989 a 2005"
+ },
+ {
+  "t": "Os 10 clubes campeões da Copa do Brasil de 2006 a 2017",
+  "cat": "Esportes",
+  "itens": [
+   "Flamengo",
+   "Fluminense",
+   "Sport",
+   "Corinthians",
+   "Santos",
+   "Vasco",
+   "Palmeiras",
+   "Atlético Mineiro",
+   "Grêmio",
+   "Cruzeiro"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros clubes brasileiros campeões da Libertadores",
+  "cat": "Esportes",
+  "itens": [
+   "Santos",
+   "Cruzeiro",
+   "Flamengo",
+   "Grêmio",
+   "São Paulo",
+   "Vasco",
+   "Palmeiras",
+   "Internacional",
+   "Corinthians",
+   "Atlético Mineiro"
+  ],
+  "nota": "De 1962 a 2013"
+ },
+ {
+  "t": "Os 10 primeiros clubes distintos campeões da Libertadores",
+  "cat": "Esportes",
+  "itens": [
+   "Peñarol",
+   "Santos",
+   "Independiente",
+   "Racing",
+   "Estudiantes",
+   "Nacional (URU)",
+   "Cruzeiro",
+   "Boca Juniors",
+   "Olimpia",
+   "Flamengo"
+  ],
+  "nota": "De 1960 a 1981"
+ },
+ {
+  "t": "Os 10 clubes campeões da Libertadores de 2000 a 2013",
+  "cat": "Esportes",
+  "itens": [
+   "Boca Juniors",
+   "Olimpia",
+   "Once Caldas",
+   "São Paulo",
+   "Internacional",
+   "LDU",
+   "Estudiantes",
+   "Santos",
+   "Corinthians",
+   "Atlético Mineiro"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros clubes distintos campeões da Copa dos Campeões/Champions",
+  "cat": "Esportes",
+  "itens": [
+   "Real Madrid",
+   "Benfica",
+   "Milan",
+   "Inter de Milão",
+   "Celtic",
+   "Manchester United",
+   "Feyenoord",
+   "Ajax",
+   "Bayern de Munique",
+   "Liverpool"
+  ],
+  "nota": "De 1956 a 1977"
+ },
+ {
+  "t": "Os 10 clubes campeões da Champions League de 2001 a 2023",
+  "cat": "Esportes",
+  "itens": [
+   "Bayern de Munique",
+   "Real Madrid",
+   "Milan",
+   "Porto",
+   "Liverpool",
+   "Barcelona",
+   "Manchester United",
+   "Inter de Milão",
+   "Chelsea",
+   "Manchester City"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros clubes campeões do Mundial de Clubes da FIFA",
+  "cat": "Esportes",
+  "itens": [
+   "Corinthians",
+   "São Paulo",
+   "Internacional",
+   "Milan",
+   "Manchester United",
+   "Barcelona",
+   "Inter de Milão",
+   "Bayern de Munique",
+   "Real Madrid",
+   "Liverpool"
+  ],
+  "nota": "De 2000 a 2019; não conta o antigo Intercontinental"
+ },
+ {
+  "t": "As 10 seleções campeãs da Eurocopa",
+  "cat": "Esportes",
+  "itens": [
+   "Espanha",
+   "Alemanha / Alemanha Ocidental",
+   "Itália",
+   "França",
+   "União Soviética / URSS",
+   "Tchecoslováquia",
+   "Holanda / Países Baixos",
+   "Dinamarca",
+   "Grécia",
+   "Portugal"
+  ],
+  "nota": "Até a Euro 2024"
+ },
+ {
+  "t": "Os 10 anos de Copas do Mundo vencidas por seleções sul-americanas",
+  "cat": "Esportes",
+  "itens": [
+   "1930",
+   "1950",
+   "1958",
+   "1962",
+   "1970",
+   "1978",
+   "1986",
+   "1994",
+   "2002",
+   "2022"
+  ],
+  "nota": "Uruguai, Brasil e Argentina; até 2022"
+ },
+ {
+  "t": "Os 10 jogadores de linha titulares do Brasil na final da Copa de 1958",
+  "cat": "Esportes",
+  "itens": [
+   "Djalma Santos",
+   "Bellini",
+   "Orlando",
+   "Nílton Santos",
+   "Zito",
+   "Didi",
+   "Garrincha",
+   "Vavá",
+   "Pelé",
+   "Zagallo"
+  ],
+  "nota": "Final contra a Suécia; goleiro (Gilmar) não conta"
+ },
+ {
+  "t": "Os 10 jogadores de linha titulares do Brasil na final da Copa de 1962",
+  "cat": "Esportes",
+  "itens": [
+   "Djalma Santos",
+   "Mauro",
+   "Zózimo",
+   "Nílton Santos",
+   "Zito",
+   "Didi",
+   "Garrincha",
+   "Vavá",
+   "Amarildo",
+   "Zagallo"
+  ],
+  "nota": "Final contra a Tchecoslováquia; goleiro (Gilmar) não conta"
+ },
+ {
+  "t": "Os 10 jogadores de linha titulares do Brasil na final da Copa de 1970",
+  "cat": "Esportes",
+  "itens": [
+   "Carlos Alberto Torres / Carlos Alberto",
+   "Brito",
+   "Piazza",
+   "Everaldo",
+   "Clodoaldo",
+   "Gérson",
+   "Jairzinho",
+   "Tostão",
+   "Pelé",
+   "Rivelino"
+  ],
+  "nota": "Final contra a Itália; goleiro (Félix) não conta"
+ },
+ {
+  "t": "Os 10 jogadores de linha titulares do Brasil na final da Copa de 1994",
+  "cat": "Esportes",
+  "itens": [
+   "Jorginho",
+   "Aldair",
+   "Márcio Santos",
+   "Branco",
+   "Mauro Silva",
+   "Dunga",
+   "Mazinho",
+   "Zinho",
+   "Bebeto",
+   "Romário"
+  ],
+  "nota": "Final contra a Itália; goleiro (Taffarel) não conta"
+ },
+ {
+  "t": "Os 10 jogadores de linha titulares do Brasil na final da Copa de 2002",
+  "cat": "Esportes",
+  "itens": [
+   "Cafu",
+   "Lúcio",
+   "Edmílson",
+   "Roque Júnior",
+   "Roberto Carlos",
+   "Gilberto Silva",
+   "Kléberson",
+   "Ronaldinho Gaúcho / Ronaldinho",
+   "Rivaldo",
+   "Ronaldo Fenômeno / Ronaldo"
+  ],
+  "nota": "Final contra a Alemanha; goleiro (Marcos) não conta"
+ },
+ {
+  "t": "Os 10 técnicos campeões da Copa do Mundo de 1958 a 1994",
+  "cat": "Esportes",
+  "itens": [
+   "Vicente Feola",
+   "Aymoré Moreira",
+   "Alf Ramsey",
+   "Zagallo",
+   "Helmut Schön",
+   "César Luis Menotti / Menotti",
+   "Enzo Bearzot",
+   "Carlos Bilardo",
+   "Franz Beckenbauer",
+   "Carlos Alberto Parreira / Parreira"
+  ]
+ },
+ {
+  "t": "Os 10 capitães que ergueram a Copa do Mundo de 1958 a 1994",
+  "cat": "Esportes",
+  "itens": [
+   "Bellini",
+   "Mauro",
+   "Bobby Moore",
+   "Carlos Alberto Torres / Carlos Alberto",
+   "Franz Beckenbauer",
+   "Daniel Passarella",
+   "Dino Zoff",
+   "Diego Maradona / Maradona",
+   "Lothar Matthäus",
+   "Dunga"
+  ]
+ },
+ {
+  "t": "Os 10 mascotes das Copas do Mundo de 1982 a 2018",
+  "cat": "Esportes",
+  "itens": [
+   "Naranjito",
+   "Pique",
+   "Ciao",
+   "Striker",
+   "Footix",
+   "Ato, Kaz e Nik / Spheriks",
+   "Goleo",
+   "Zakumi",
+   "Fuleco",
+   "Zabivaka"
+  ]
+ },
+ {
+  "t": "As 10 bolas oficiais das Copas do Mundo de 1986 a 2022",
+  "cat": "Esportes",
+  "itens": [
+   "Azteca",
+   "Etrusco",
+   "Questra",
+   "Tricolore",
+   "Fevernova",
+   "Teamgeist",
+   "Jabulani",
+   "Brazuca",
+   "Telstar 18",
+   "Al Rihla"
+  ]
+ },
+ {
+  "t": "Os 10 países campeões olímpicos de futebol masculino de 1960 a 2000",
+  "cat": "Esportes",
+  "itens": [
+   "Iugoslávia",
+   "Hungria",
+   "Polônia",
+   "Alemanha Oriental",
+   "Tchecoslováquia",
+   "França",
+   "União Soviética / URSS",
+   "Espanha",
+   "Nigéria",
+   "Camarões"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros pilotos campeões mundiais de Fórmula 1",
+  "cat": "Esportes",
+  "itens": [
+   "Giuseppe Farina",
+   "Juan Manuel Fangio",
+   "Alberto Ascari",
+   "Mike Hawthorn",
+   "Jack Brabham",
+   "Phil Hill",
+   "Graham Hill",
+   "Jim Clark",
+   "John Surtees",
+   "Denny Hulme"
+  ],
+  "nota": "Campeões distintos, de 1950 a 1967"
+ },
+ {
+  "t": "Os 10 pilotos campeões mundiais de F1 entre 1970 e 1982",
+  "cat": "Esportes",
+  "itens": [
+   "Jochen Rindt",
+   "Jackie Stewart",
+   "Emerson Fittipaldi",
+   "Niki Lauda",
+   "James Hunt",
+   "Mario Andretti",
+   "Jody Scheckter",
+   "Alan Jones",
+   "Nelson Piquet",
+   "Keke Rosberg"
+  ]
+ },
+ {
+  "t": "Os 10 pilotos campeões mundiais de F1 entre 1992 e 2009",
+  "cat": "Esportes",
+  "itens": [
+   "Nigel Mansell",
+   "Alain Prost",
+   "Michael Schumacher",
+   "Damon Hill",
+   "Jacques Villeneuve",
+   "Mika Häkkinen",
+   "Fernando Alonso",
+   "Kimi Räikkönen",
+   "Lewis Hamilton",
+   "Jenson Button"
+  ]
+ },
+ {
+  "t": "As 10 primeiras equipes campeãs de construtores da F1",
+  "cat": "Esportes",
+  "itens": [
+   "Vanwall",
+   "Cooper",
+   "Ferrari",
+   "BRM",
+   "Lotus",
+   "Brabham",
+   "Matra",
+   "Tyrrell",
+   "McLaren",
+   "Williams"
+  ],
+  "nota": "Equipes distintas, de 1958 a 1980"
+ },
+ {
+  "t": "As 10 equipes da temporada 2024 da Fórmula 1",
+  "cat": "Esportes",
+  "itens": [
+   "Red Bull",
+   "Ferrari",
+   "Mercedes",
+   "McLaren",
+   "Aston Martin",
+   "Alpine",
+   "Williams",
+   "RB / Racing Bulls",
+   "Sauber / Kick Sauber",
+   "Haas"
+  ],
+  "nota": "Temporada 2024"
+ },
+ {
+  "t": "Os 10 campeões de Wimbledon (masculino) de 1990 a 2011",
+  "cat": "Esportes",
+  "itens": [
+   "Stefan Edberg",
+   "Michael Stich",
+   "Andre Agassi",
+   "Pete Sampras",
+   "Richard Krajicek",
+   "Goran Ivanišević",
+   "Lleyton Hewitt",
+   "Roger Federer",
+   "Rafael Nadal",
+   "Novak Djokovic"
+  ]
+ },
+ {
+  "t": "Os 10 campeões de Roland Garros (masculino) de 1992 a 2004",
+  "cat": "Esportes",
+  "itens": [
+   "Jim Courier",
+   "Sergi Bruguera",
+   "Thomas Muster",
+   "Yevgeny Kafelnikov",
+   "Gustavo Kuerten / Guga",
+   "Carlos Moyá",
+   "Andre Agassi",
+   "Albert Costa",
+   "Juan Carlos Ferrero",
+   "Gastón Gaudio"
+  ]
+ },
+ {
+  "t": "Os 10 campeões do US Open (masculino) de 1990 a 2010",
+  "cat": "Esportes",
+  "itens": [
+   "Pete Sampras",
+   "Stefan Edberg",
+   "Andre Agassi",
+   "Patrick Rafter",
+   "Marat Safin",
+   "Lleyton Hewitt",
+   "Andy Roddick",
+   "Roger Federer",
+   "Juan Martín del Potro",
+   "Rafael Nadal"
+  ]
+ },
+ {
+  "t": "Os 10 campeões do Aberto da Austrália (masculino) de 1990 a 2005",
+  "cat": "Esportes",
+  "itens": [
+   "Ivan Lendl",
+   "Boris Becker",
+   "Jim Courier",
+   "Pete Sampras",
+   "Andre Agassi",
+   "Petr Korda",
+   "Yevgeny Kafelnikov",
+   "Thomas Johansson",
+   "Roger Federer",
+   "Marat Safin"
+  ]
+ },
+ {
+  "t": "As 10 campeãs de Wimbledon (feminino) de 1990 a 2006",
+  "cat": "Esportes",
+  "itens": [
+   "Martina Navratilova",
+   "Steffi Graf",
+   "Conchita Martínez",
+   "Martina Hingis",
+   "Jana Novotná",
+   "Lindsay Davenport",
+   "Venus Williams",
+   "Serena Williams",
+   "Maria Sharapova",
+   "Amélie Mauresmo"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros tenistas a chegar ao nº 1 do ranking da ATP",
+  "cat": "Esportes",
+  "itens": [
+   "Ilie Năstase",
+   "John Newcombe",
+   "Jimmy Connors",
+   "Björn Borg",
+   "John McEnroe",
+   "Ivan Lendl",
+   "Mats Wilander",
+   "Stefan Edberg",
+   "Boris Becker",
+   "Jim Courier"
+  ],
+  "nota": "De 1973 a 1992"
+ },
+ {
+  "t": "As 10 primeiras tenistas a chegar ao nº 1 do ranking da WTA",
+  "cat": "Esportes",
+  "itens": [
+   "Chris Evert",
+   "Martina Navratilova",
+   "Tracy Austin",
+   "Steffi Graf",
+   "Monica Seles",
+   "Arantxa Sánchez Vicario",
+   "Martina Hingis",
+   "Lindsay Davenport",
+   "Jennifer Capriati",
+   "Venus Williams"
+  ],
+  "nota": "De 1975 a 2002"
+ },
+ {
+  "t": "Os 10 times campeões da NBA de 2013 a 2025",
+  "cat": "Esportes",
+  "itens": [
+   "Miami Heat",
+   "San Antonio Spurs",
+   "Golden State Warriors",
+   "Cleveland Cavaliers",
+   "Toronto Raptors",
+   "Los Angeles Lakers",
+   "Milwaukee Bucks",
+   "Denver Nuggets",
+   "Boston Celtics",
+   "Oklahoma City Thunder"
+  ]
+ },
+ {
+  "t": "Os 10 times campeões da NBA de 1977 a 1999",
+  "cat": "Esportes",
+  "itens": [
+   "Portland Trail Blazers",
+   "Washington Bullets",
+   "Seattle SuperSonics",
+   "Los Angeles Lakers",
+   "Boston Celtics",
+   "Philadelphia 76ers",
+   "Detroit Pistons",
+   "Chicago Bulls",
+   "Houston Rockets",
+   "San Antonio Spurs"
+  ]
+ },
+ {
+  "t": "Os 10 jogadores eleitos MVP da NBA de 1980 a 1999",
+  "cat": "Esportes",
+  "itens": [
+   "Kareem Abdul-Jabbar",
+   "Julius Erving",
+   "Moses Malone",
+   "Larry Bird",
+   "Magic Johnson",
+   "Michael Jordan",
+   "Charles Barkley",
+   "Hakeem Olajuwon",
+   "David Robinson",
+   "Karl Malone"
+  ],
+  "nota": "MVP da temporada regular"
+ },
+ {
+  "t": "Os 10 jogadores eleitos MVP da NBA de 2000 a 2014",
+  "cat": "Esportes",
+  "itens": [
+   "Shaquille O'Neal",
+   "Allen Iverson",
+   "Tim Duncan",
+   "Kevin Garnett",
+   "Steve Nash",
+   "Dirk Nowitzki",
+   "Kobe Bryant",
+   "LeBron James",
+   "Derrick Rose",
+   "Kevin Durant"
+  ],
+  "nota": "MVP da temporada regular"
+ },
+ {
+  "t": "Os 10 campeões mundiais da principal categoria do motociclismo (1990-2013)",
+  "cat": "Esportes",
+  "itens": [
+   "Wayne Rainey",
+   "Kevin Schwantz",
+   "Mick Doohan",
+   "Àlex Crivillé",
+   "Kenny Roberts Jr.",
+   "Valentino Rossi",
+   "Nicky Hayden",
+   "Casey Stoner",
+   "Jorge Lorenzo",
+   "Marc Márquez"
+  ],
+  "nota": "500cc / MotoGP"
+ },
+ {
+  "t": "Os 10 países com mais ouros nas Olimpíadas de Paris 2024",
+  "cat": "Esportes",
+  "itens": [
+   "Estados Unidos / EUA",
+   "China",
+   "Japão",
+   "Austrália",
+   "França",
+   "Holanda / Países Baixos",
+   "Reino Unido / Grã-Bretanha",
+   "Coreia do Sul",
+   "Itália",
+   "Alemanha"
+  ]
+ },
+ {
+  "t": "Os 10 campeões olímpicos dos 100 m rasos masculino de 1968 a 2008",
+  "cat": "Esportes",
+  "itens": [
+   "Jim Hines",
+   "Valeriy Borzov",
+   "Hasely Crawford",
+   "Allan Wells",
+   "Carl Lewis",
+   "Linford Christie",
+   "Donovan Bailey",
+   "Maurice Greene",
+   "Justin Gatlin",
+   "Usain Bolt"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros campeões mundiais de xadrez",
+  "cat": "Esportes",
+  "itens": [
+   "Wilhelm Steinitz",
+   "Emanuel Lasker",
+   "José Raúl Capablanca",
+   "Alexander Alekhine",
+   "Max Euwe",
+   "Mikhail Botvinnik",
+   "Vasily Smyslov",
+   "Mikhail Tal",
+   "Tigran Petrosian",
+   "Boris Spassky"
+  ]
+ },
+ {
+  "t": "As 10 provas do decatlo",
+  "cat": "Esportes",
+  "itens": [
+   "100 metros rasos",
+   "Salto em distância",
+   "Arremesso de peso",
+   "Salto em altura",
+   "400 metros rasos",
+   "110 metros com barreiras",
+   "Lançamento de disco",
+   "Salto com vara",
+   "Lançamento de dardo",
+   "1500 metros"
+  ]
+ },
+ {
+  "t": "Os 10 presidentes da história do Comitê Olímpico Internacional (COI)",
+  "cat": "Esportes",
+  "itens": [
+   "Demetrios Vikelas",
+   "Pierre de Coubertin",
+   "Henri de Baillet-Latour",
+   "Sigfrid Edström",
+   "Avery Brundage",
+   "Lord Killanin",
+   "Juan Antonio Samaranch",
+   "Jacques Rogge",
+   "Thomas Bach",
+   "Kirsty Coventry"
+  ],
+  "nota": "Até 2025"
+ },
+ {
+  "t": "Os 10 primeiros presidentes do Brasil",
+  "cat": "História",
+  "itens": [
+   "Deodoro da Fonseca",
+   "Floriano Peixoto",
+   "Prudente de Morais",
+   "Campos Sales",
+   "Rodrigues Alves",
+   "Afonso Pena",
+   "Nilo Peçanha",
+   "Hermes da Fonseca",
+   "Venceslau Brás",
+   "Delfim Moreira"
+  ]
+ },
+ {
+  "t": "Os 10 presidentes do Brasil entre a Revolução de 1930 e o golpe de 1964",
+  "cat": "História",
+  "itens": [
+   "Getúlio Vargas",
+   "José Linhares",
+   "Eurico Gaspar Dutra",
+   "Café Filho",
+   "Carlos Luz",
+   "Nereu Ramos",
+   "Juscelino Kubitschek / JK",
+   "Jânio Quadros",
+   "Ranieri Mazzilli",
+   "João Goulart / Jango"
+  ],
+  "nota": "Inclui interinos; sem a junta de 1930"
+ },
+ {
+  "t": "Os 10 presidentes do Brasil de Geisel a Bolsonaro",
+  "cat": "História",
+  "itens": [
+   "Ernesto Geisel",
+   "João Figueiredo",
+   "José Sarney",
+   "Fernando Collor",
+   "Itamar Franco",
+   "Fernando Henrique Cardoso / FHC",
+   "Lula",
+   "Dilma Rousseff",
+   "Michel Temer",
+   "Jair Bolsonaro"
+  ]
+ },
+ {
+  "t": "Os 10 presidentes que governaram o Brasil por mais tempo",
+  "cat": "História",
+  "itens": [
+   "Getúlio Vargas",
+   "Lula",
+   "Fernando Henrique Cardoso / FHC",
+   "João Figueiredo",
+   "Dilma Rousseff",
+   "José Sarney",
+   "Ernesto Geisel",
+   "Juscelino Kubitschek / JK",
+   "Eurico Gaspar Dutra",
+   "Emílio Garrastazu Médici"
+  ],
+  "nota": "Tempo total no cargo; até 2025"
+ },
+ {
+  "t": "Os 10 anos com eleição presidencial direta no Brasil de 1945 a 2010",
+  "cat": "História",
+  "itens": [
+   "1945",
+   "1950",
+   "1955",
+   "1960",
+   "1989",
+   "1994",
+   "1998",
+   "2002",
+   "2006",
+   "2010"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros vice-presidentes dos Estados Unidos",
+  "cat": "História",
+  "itens": [
+   "John Adams",
+   "Thomas Jefferson",
+   "Aaron Burr",
+   "George Clinton",
+   "Elbridge Gerry",
+   "Daniel Tompkins",
+   "John C. Calhoun",
+   "Martin Van Buren",
+   "Richard Mentor Johnson",
+   "John Tyler"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros presidentes dos Estados Unidos",
+  "cat": "História",
+  "itens": [
+   "George Washington",
+   "John Adams",
+   "Thomas Jefferson",
+   "James Madison",
+   "James Monroe",
+   "John Quincy Adams",
+   "Andrew Jackson",
+   "Martin Van Buren",
+   "William Henry Harrison",
+   "John Tyler"
+  ]
+ },
+ {
+  "t": "Os 10 presidentes dos EUA de Abraham Lincoln a Theodore Roosevelt",
+  "cat": "História",
+  "itens": [
+   "Abraham Lincoln",
+   "Andrew Johnson",
+   "Ulysses S. Grant",
+   "Rutherford B. Hayes",
+   "James Garfield",
+   "Chester Arthur",
+   "Grover Cleveland",
+   "Benjamin Harrison",
+   "William McKinley",
+   "Theodore Roosevelt"
+  ]
+ },
+ {
+  "t": "Os 10 presidentes dos EUA de Theodore Roosevelt a John Kennedy",
+  "cat": "História",
+  "itens": [
+   "Theodore Roosevelt",
+   "William Taft",
+   "Woodrow Wilson",
+   "Warren Harding",
+   "Calvin Coolidge",
+   "Herbert Hoover",
+   "Franklin D. Roosevelt",
+   "Harry Truman",
+   "Dwight Eisenhower",
+   "John F. Kennedy"
+  ]
+ },
+ {
+  "t": "Os 10 presidentes dos EUA de John Kennedy a Barack Obama",
+  "cat": "História",
+  "itens": [
+   "John F. Kennedy",
+   "Lyndon Johnson",
+   "Richard Nixon",
+   "Gerald Ford",
+   "Jimmy Carter",
+   "Ronald Reagan",
+   "George Bush (pai)",
+   "Bill Clinton",
+   "George W. Bush (filho)",
+   "Barack Obama"
+  ]
+ },
+ {
+  "t": "Os 10 papas mais recentes",
+  "cat": "História",
+  "itens": [
+   "Leão XIV",
+   "Francisco",
+   "Bento XVI",
+   "João Paulo II",
+   "João Paulo I",
+   "Paulo VI",
+   "João XXIII",
+   "Pio XII",
+   "Pio XI",
+   "Bento XV"
+  ],
+  "nota": "Até 2025"
+ },
+ {
+  "t": "Os 10 primeiros papas da Igreja Católica",
+  "cat": "História",
+  "itens": [
+   "Pedro",
+   "Lino",
+   "Anacleto / Cleto",
+   "Clemente I",
+   "Evaristo",
+   "Alexandre I",
+   "Sisto I",
+   "Telésforo",
+   "Higino",
+   "Pio I"
+  ],
+  "nota": "Pela lista oficial do Vaticano"
+ },
+ {
+  "t": "Os 10 nomes mais usados por papas",
+  "cat": "História",
+  "itens": [
+   "João",
+   "Gregório",
+   "Bento",
+   "Clemente",
+   "Leão",
+   "Inocêncio",
+   "Pio",
+   "Estêvão",
+   "Bonifácio",
+   "Urbano"
+  ],
+  "nota": "Até 2025; sem antipapas"
+ },
+ {
+  "t": "Os 10 primeiros imperadores romanos",
+  "cat": "História",
+  "itens": [
+   "Augusto",
+   "Tibério",
+   "Calígula",
+   "Cláudio",
+   "Nero",
+   "Galba",
+   "Otão",
+   "Vitélio",
+   "Vespasiano",
+   "Tito"
+  ]
+ },
+ {
+  "t": "Os 10 imperadores romanos de Nerva a Septímio Severo",
+  "cat": "História",
+  "itens": [
+   "Nerva",
+   "Trajano",
+   "Adriano",
+   "Antonino Pio",
+   "Marco Aurélio",
+   "Lúcio Vero",
+   "Cômodo",
+   "Pertinax",
+   "Dídio Juliano",
+   "Septímio Severo"
+  ],
+  "nota": "Inclui o coimperador Lúcio Vero"
+ },
+ {
+  "t": "Os 10 últimos imperadores romanos do Ocidente",
+  "cat": "História",
+  "itens": [
+   "Valentiniano III",
+   "Petrônio Máximo",
+   "Ávito",
+   "Majoriano",
+   "Líbio Severo",
+   "Antêmio",
+   "Olíbrio",
+   "Glicério",
+   "Júlio Nepos",
+   "Rômulo Augusto / Rômulo Augústulo"
+  ],
+  "nota": "De 425 a 476"
+ },
+ {
+  "t": "Os 10 primeiros reis de Portugal",
+  "cat": "História",
+  "itens": [
+   "D. Afonso Henriques / Afonso I",
+   "D. Sancho I",
+   "D. Afonso II",
+   "D. Sancho II",
+   "D. Afonso III",
+   "D. Dinis",
+   "D. Afonso IV",
+   "D. Pedro I",
+   "D. Fernando I",
+   "D. João I"
+  ]
+ },
+ {
+  "t": "Os 10 últimos reis de Portugal",
+  "cat": "História",
+  "itens": [
+   "D. José I",
+   "D. Maria I",
+   "D. João VI",
+   "D. Pedro IV / D. Pedro I do Brasil",
+   "D. Miguel I",
+   "D. Maria II",
+   "D. Pedro V",
+   "D. Luís I",
+   "D. Carlos I",
+   "D. Manuel II"
+  ],
+  "nota": "Inclui D. Miguel I"
+ },
+ {
+  "t": "Os 10 primeiros reis da Inglaterra após a conquista normanda (1066)",
+  "cat": "História",
+  "itens": [
+   "Guilherme I / Guilherme, o Conquistador",
+   "Guilherme II",
+   "Henrique I",
+   "Estêvão",
+   "Henrique II",
+   "Ricardo I / Ricardo Coração de Leão",
+   "João / João Sem-Terra",
+   "Henrique III",
+   "Eduardo I",
+   "Eduardo II"
+  ],
+  "nota": "Sem a imperatriz Matilde (disputa)"
+ },
+ {
+  "t": "Os 10 monarcas britânicos de Jorge III a Carlos III",
+  "cat": "História",
+  "itens": [
+   "Jorge III",
+   "Jorge IV",
+   "Guilherme IV",
+   "Vitória",
+   "Eduardo VII",
+   "Jorge V",
+   "Eduardo VIII",
+   "Jorge VI",
+   "Elizabeth II",
+   "Carlos III / Charles III"
+  ]
+ },
+ {
+  "t": "Os 10 últimos monarcas da França (de Henrique IV a Napoleão III)",
+  "cat": "História",
+  "itens": [
+   "Henrique IV",
+   "Luís XIII",
+   "Luís XIV",
+   "Luís XV",
+   "Luís XVI",
+   "Napoleão I / Napoleão Bonaparte",
+   "Luís XVIII",
+   "Carlos X",
+   "Luís Filipe I",
+   "Napoleão III"
+  ],
+  "nota": "Inclui imperadores; sem Luís XVII e Napoleão II"
+ },
+ {
+  "t": "Os 10 primeiros reis da dinastia capetiana na França",
+  "cat": "História",
+  "itens": [
+   "Hugo Capeto",
+   "Roberto II",
+   "Henrique I",
+   "Filipe I",
+   "Luís VI",
+   "Luís VII",
+   "Filipe II / Filipe Augusto",
+   "Luís VIII",
+   "Luís IX / São Luís",
+   "Filipe III"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros sultões do Império Otomano",
+  "cat": "História",
+  "itens": [
+   "Osman I",
+   "Orhan",
+   "Murad I",
+   "Bayezid I",
+   "Mehmed I",
+   "Murad II",
+   "Mehmed II / Maomé II",
+   "Bayezid II",
+   "Selim I",
+   "Solimão, o Magnífico / Suleiman"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros estados a ratificar a Constituição dos EUA",
+  "cat": "História",
+  "itens": [
+   "Delaware",
+   "Pensilvânia",
+   "Nova Jersey",
+   "Geórgia",
+   "Connecticut",
+   "Massachusetts",
+   "Maryland",
+   "Carolina do Sul",
+   "New Hampshire",
+   "Virgínia"
+  ]
+ },
+ {
+  "t": "Os 10 últimos estados a entrar nos Estados Unidos",
+  "cat": "História",
+  "itens": [
+   "Havaí",
+   "Alasca",
+   "Arizona",
+   "Novo México",
+   "Oklahoma",
+   "Utah",
+   "Wyoming",
+   "Idaho",
+   "Washington",
+   "Montana"
+  ],
+  "nota": "Do 41º (Montana, 1889) ao 50º (Havaí, 1959)"
+ },
+ {
+  "t": "Os 10 primeiros membros da Comunidade Europeia (atual União Europeia)",
+  "cat": "História",
+  "itens": [
+   "França",
+   "Alemanha Ocidental / Alemanha",
+   "Itália",
+   "Bélgica",
+   "Holanda / Países Baixos",
+   "Luxemburgo",
+   "Reino Unido",
+   "Irlanda",
+   "Dinamarca",
+   "Grécia"
+  ],
+  "nota": "6 fundadores (1957), 3 em 1973 e a Grécia em 1981"
+ },
+ {
+  "t": "Os 10 países que entraram na União Europeia em 2004",
+  "cat": "História",
+  "itens": [
+   "Chipre",
+   "Eslováquia",
+   "Eslovênia",
+   "Estônia",
+   "Hungria",
+   "Letônia",
+   "Lituânia",
+   "Malta",
+   "Polônia",
+   "República Tcheca / Tchéquia"
+  ]
+ },
+ {
+  "t": "Os 10 países que entraram na OTAN em 1999 e 2004",
+  "cat": "História",
+  "itens": [
+   "Polônia",
+   "Hungria",
+   "República Tcheca / Tchéquia",
+   "Bulgária",
+   "Estônia",
+   "Letônia",
+   "Lituânia",
+   "Romênia",
+   "Eslováquia",
+   "Eslovênia"
+  ]
+ },
+ {
+  "t": "Os 10 países fundadores do Conselho da Europa (1949)",
+  "cat": "História",
+  "itens": [
+   "Bélgica",
+   "Dinamarca",
+   "França",
+   "Irlanda",
+   "Itália",
+   "Luxemburgo",
+   "Holanda / Países Baixos",
+   "Noruega",
+   "Suécia",
+   "Reino Unido"
+  ]
+ },
+ {
+  "t": "Os 10 países membros da ASEAN (até 2024)",
+  "cat": "História",
+  "itens": [
+   "Brunei",
+   "Camboja",
+   "Filipinas",
+   "Indonésia",
+   "Laos",
+   "Malásia",
+   "Mianmar",
+   "Singapura",
+   "Tailândia",
+   "Vietnã"
+  ],
+  "nota": "Antes da entrada do Timor-Leste"
+ },
+ {
+  "t": "As 10 monarquias hereditárias da Europa",
+  "cat": "História",
+  "itens": [
+   "Reino Unido",
+   "Espanha",
+   "Holanda / Países Baixos",
+   "Bélgica",
+   "Luxemburgo",
+   "Dinamarca",
+   "Suécia",
+   "Noruega",
+   "Mônaco",
+   "Liechtenstein"
+  ],
+  "nota": "Não contam Vaticano (eletiva) nem Andorra (coprincipado)"
+ },
+ {
+  "t": "Os 10 primeiros-ministros britânicos de Thatcher a Starmer",
+  "cat": "História",
+  "itens": [
+   "Margaret Thatcher",
+   "John Major",
+   "Tony Blair",
+   "Gordon Brown",
+   "David Cameron",
+   "Theresa May",
+   "Boris Johnson",
+   "Liz Truss",
+   "Rishi Sunak",
+   "Keir Starmer"
+  ],
+  "nota": "De 1979 a 2024"
+ },
+ {
+  "t": "Os 10 primeiros-ministros britânicos de Chamberlain a Thatcher",
+  "cat": "História",
+  "itens": [
+   "Neville Chamberlain",
+   "Winston Churchill",
+   "Clement Attlee",
+   "Anthony Eden",
+   "Harold Macmillan",
+   "Alec Douglas-Home",
+   "Harold Wilson",
+   "Edward Heath",
+   "James Callaghan",
+   "Margaret Thatcher"
+  ],
+  "nota": "De 1937 a 1979"
+ },
+ {
+  "t": "Os 10 chanceleres da Alemanha desde 1949",
+  "cat": "História",
+  "itens": [
+   "Konrad Adenauer",
+   "Ludwig Erhard",
+   "Kurt Georg Kiesinger",
+   "Willy Brandt",
+   "Helmut Schmidt",
+   "Helmut Kohl",
+   "Gerhard Schröder",
+   "Angela Merkel",
+   "Olaf Scholz",
+   "Friedrich Merz"
+  ],
+  "nota": "Alemanha Ocidental/unificada; sem interinos; até 2025"
+ },
+ {
+  "t": "Os 10 presidentes da França desde 1947",
+  "cat": "História",
+  "itens": [
+   "Vincent Auriol",
+   "René Coty",
+   "Charles de Gaulle",
+   "Georges Pompidou",
+   "Valéry Giscard d'Estaing",
+   "François Mitterrand",
+   "Jacques Chirac",
+   "Nicolas Sarkozy",
+   "François Hollande",
+   "Emmanuel Macron"
+  ],
+  "nota": "IV e V Repúblicas; sem interinos"
+ },
+ {
+  "t": "Os 10 primeiros presidentes da República Italiana",
+  "cat": "História",
+  "itens": [
+   "Enrico De Nicola",
+   "Luigi Einaudi",
+   "Giovanni Gronchi",
+   "Antonio Segni",
+   "Giuseppe Saragat",
+   "Giovanni Leone",
+   "Sandro Pertini",
+   "Francesco Cossiga",
+   "Oscar Luigi Scalfaro",
+   "Carlo Azeglio Ciampi"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros homens a pisar na Lua",
+  "cat": "História",
+  "itens": [
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Pete Conrad",
+   "Alan Bean",
+   "Alan Shepard",
+   "Edgar Mitchell",
+   "David Scott",
+   "James Irwin",
+   "John Young",
+   "Charles Duke"
+  ]
+ },
+ {
+  "t": "As 10 primeiras pessoas a ir ao espaço",
+  "cat": "História",
+  "itens": [
+   "Yuri Gagarin",
+   "Alan Shepard",
+   "Gus Grissom",
+   "Gherman Titov",
+   "John Glenn",
+   "Scott Carpenter",
+   "Andriyan Nikolayev",
+   "Pavel Popovich",
+   "Wally Schirra",
+   "Gordon Cooper"
+  ],
+  "nota": "De 1961 a 1963; inclui voos suborbitais"
+ },
+ {
+  "t": "Os 10 primeiros países a legalizar o casamento gay",
+  "cat": "História",
+  "itens": [
+   "Holanda / Países Baixos",
+   "Bélgica",
+   "Espanha",
+   "Canadá",
+   "África do Sul",
+   "Noruega",
+   "Suécia",
+   "Portugal",
+   "Islândia",
+   "Argentina"
+  ],
+  "nota": "Em lei nacional, de 2001 a 2010"
+ },
+ {
+  "t": "Os 10 países que entraram mais recentemente na ONU",
+  "cat": "História",
+  "itens": [
+   "Sudão do Sul",
+   "Montenegro",
+   "Timor-Leste",
+   "Suíça",
+   "Tuvalu",
+   "Sérvia / Iugoslávia",
+   "Tonga",
+   "Nauru",
+   "Kiribati",
+   "Palau"
+  ],
+  "nota": "De Palau (1994) ao Sudão do Sul (2011)"
+ },
+ {
   "t": "Os 10 primeiros longas da Pixar",
   "cat": "Cinema e TV",
   "itens": [
@@ -1680,6 +3330,1520 @@
   "nota": "Edição original de 1979"
  },
  {
+  "t": "Os 10 feriados nacionais do Brasil",
+  "cat": "Brasil",
+  "itens": [
+   "Confraternização Universal/Ano-Novo",
+   "Sexta-feira Santa/Paixão de Cristo",
+   "Tiradentes",
+   "Dia do Trabalho",
+   "Independência",
+   "Nossa Senhora Aparecida",
+   "Finados",
+   "Proclamação da República",
+   "Consciência Negra",
+   "Natal"
+  ],
+  "nota": "Carnaval e Corpus Christi são ponto facultativo"
+ },
+ {
+  "t": "Os 10 estados menos populosos do Brasil (Censo 2022, sem o DF)",
+  "cat": "Brasil",
+  "itens": [
+   "Roraima",
+   "Amapá",
+   "Acre",
+   "Tocantins",
+   "Rondônia",
+   "Sergipe",
+   "Mato Grosso do Sul",
+   "Alagoas",
+   "Piauí",
+   "Rio Grande do Norte"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As capitais do Brasil da 11ª à 20ª mais populosa (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Porto Alegre",
+   "Belém",
+   "São Luís",
+   "Maceió",
+   "Campo Grande",
+   "Teresina",
+   "João Pessoa",
+   "Natal",
+   "Cuiabá",
+   "Aracaju"
+  ],
+  "nota": "IBGE 2022; ranking inclui Brasília (3ª)"
+ },
+ {
+  "t": "Os 10 estados com mais municípios",
+  "cat": "Brasil",
+  "itens": [
+   "Minas Gerais",
+   "São Paulo",
+   "Rio Grande do Sul",
+   "Bahia",
+   "Paraná",
+   "Santa Catarina",
+   "Goiás",
+   "Piauí",
+   "Paraíba",
+   "Maranhão"
+  ],
+  "nota": "MG 853, SP 645, RS 497... MA 217"
+ },
+ {
+  "t": "Os 10 estados com menos municípios",
+  "cat": "Brasil",
+  "itens": [
+   "Roraima",
+   "Amapá",
+   "Acre",
+   "Rondônia",
+   "Amazonas",
+   "Sergipe",
+   "Espírito Santo",
+   "Mato Grosso do Sul",
+   "Rio de Janeiro",
+   "Alagoas"
+  ],
+  "nota": "RR 15, AP 16, AC 22... AL 102; sem o DF"
+ },
+ {
+  "t": "As 10 cidades mais populosas do estado do Rio de Janeiro (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Rio de Janeiro",
+   "São Gonçalo",
+   "Duque de Caxias",
+   "Nova Iguaçu",
+   "Campos dos Goytacazes",
+   "Belford Roxo",
+   "Niterói",
+   "São João de Meriti",
+   "Petrópolis",
+   "Volta Redonda"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As 10 cidades mais populosas do Nordeste (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Fortaleza",
+   "Salvador",
+   "Recife",
+   "São Luís",
+   "Maceió",
+   "Teresina",
+   "João Pessoa",
+   "Natal",
+   "Jaboatão dos Guararapes",
+   "Feira de Santana"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As 10 cidades mais populosas do Rio Grande do Sul (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Porto Alegre",
+   "Caxias do Sul",
+   "Canoas",
+   "Pelotas",
+   "Santa Maria",
+   "Gravataí",
+   "Novo Hamburgo",
+   "Viamão",
+   "São Leopoldo",
+   "Passo Fundo"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As 10 cidades mais populosas de Santa Catarina (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Joinville",
+   "Florianópolis",
+   "Blumenau",
+   "São José",
+   "Itajaí",
+   "Chapecó",
+   "Palhoça",
+   "Criciúma",
+   "Jaraguá do Sul",
+   "Lages"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As 10 cidades mais populosas do Espírito Santo (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Serra",
+   "Vila Velha",
+   "Cariacica",
+   "Vitória",
+   "Cachoeiro de Itapemirim",
+   "Linhares",
+   "Guarapari",
+   "São Mateus",
+   "Colatina",
+   "Aracruz"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As 10 cidades mais populosas de Pernambuco (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Recife",
+   "Jaboatão dos Guararapes",
+   "Petrolina",
+   "Caruaru",
+   "Olinda",
+   "Paulista",
+   "Cabo de Santo Agostinho",
+   "Camaragibe",
+   "Garanhuns",
+   "Vitória de Santo Antão"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As 10 cidades mais populosas da Grande São Paulo (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "São Paulo",
+   "Guarulhos",
+   "São Bernardo do Campo",
+   "Santo André",
+   "Osasco",
+   "Mogi das Cruzes",
+   "Mauá",
+   "Diadema",
+   "Carapicuíba",
+   "Itaquaquecetuba"
+  ],
+  "nota": "Região Metropolitana de SP; IBGE 2022"
+ },
+ {
+  "t": "As 10 cidades mais populosas do Brasil que não são capitais (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Guarulhos",
+   "Campinas",
+   "São Gonçalo",
+   "São Bernardo do Campo",
+   "Duque de Caxias",
+   "Nova Iguaçu",
+   "Santo André",
+   "Osasco",
+   "Sorocaba",
+   "Uberlândia"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As cidades não capitais da 11ª à 20ª mais populosa do Brasil (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Ribeirão Preto",
+   "São José dos Campos",
+   "Jaboatão dos Guararapes",
+   "Contagem",
+   "Joinville",
+   "Feira de Santana",
+   "Londrina",
+   "Juiz de Fora",
+   "Aparecida de Goiânia",
+   "Serra"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "As 10 cidades mais populosas do Brasil fora da região Sudeste (Censo 2022)",
+  "cat": "Brasil",
+  "itens": [
+   "Brasília",
+   "Fortaleza",
+   "Salvador",
+   "Manaus",
+   "Curitiba",
+   "Recife",
+   "Goiânia",
+   "Porto Alegre",
+   "Belém",
+   "São Luís"
+  ],
+  "nota": "IBGE, Censo 2022"
+ },
+ {
+  "t": "Os 10 primeiros bichos do jogo do bicho",
+  "cat": "Brasil",
+  "itens": [
+   "Avestruz",
+   "Águia",
+   "Burro",
+   "Borboleta",
+   "Cachorro",
+   "Cabra",
+   "Carneiro",
+   "Camelo",
+   "Cobra",
+   "Coelho"
+  ],
+  "nota": "Grupos 1 a 10"
+ },
+ {
+  "t": "Os 10 últimos bichos do jogo do bicho",
+  "cat": "Brasil",
+  "itens": [
+   "Leão",
+   "Macaco",
+   "Porco",
+   "Pavão",
+   "Peru",
+   "Touro",
+   "Tigre",
+   "Urso",
+   "Veado",
+   "Vaca"
+  ],
+  "nota": "Grupos 16 a 25"
+ },
+ {
+  "t": "As 10 capitais estaduais que começam com A, B, C, F ou G",
+  "cat": "Brasil",
+  "itens": [
+   "Aracaju",
+   "Belém",
+   "Belo Horizonte",
+   "Boa Vista",
+   "Campo Grande",
+   "Cuiabá",
+   "Curitiba",
+   "Florianópolis",
+   "Fortaleza",
+   "Goiânia"
+  ],
+  "nota": "Brasília não conta (capital federal)"
+ },
+ {
+  "t": "As 10 capitais estaduais que começam com P, R, S ou T",
+  "cat": "Brasil",
+  "itens": [
+   "Palmas",
+   "Porto Alegre",
+   "Porto Velho",
+   "Recife",
+   "Rio Branco",
+   "Rio de Janeiro",
+   "Salvador",
+   "São Luís",
+   "São Paulo",
+   "Teresina"
+  ]
+ },
+ {
+  "t": "As 10 capitais estaduais com nome de mais de uma palavra",
+  "cat": "Brasil",
+  "itens": [
+   "Belo Horizonte",
+   "Boa Vista",
+   "Campo Grande",
+   "João Pessoa",
+   "Porto Alegre",
+   "Porto Velho",
+   "Rio Branco",
+   "Rio de Janeiro",
+   "São Luís",
+   "São Paulo"
+  ]
+ },
+ {
+  "t": "Os 10 estados cujo nome começa com A, B, C ou M",
+  "cat": "Brasil",
+  "itens": [
+   "Acre",
+   "Alagoas",
+   "Amapá",
+   "Amazonas",
+   "Bahia",
+   "Ceará",
+   "Maranhão",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais"
+  ]
+ },
+ {
+  "t": "Os 10 estados cujo nome começa com P ou R",
+  "cat": "Brasil",
+  "itens": [
+   "Pará",
+   "Paraíba",
+   "Paraná",
+   "Pernambuco",
+   "Piauí",
+   "Rio de Janeiro",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Rondônia",
+   "Roraima"
+  ]
+ },
+ {
+  "t": "As 10 unidades federativas com nome de mais de uma palavra (com o DF)",
+  "cat": "Brasil",
+  "itens": [
+   "Distrito Federal",
+   "Espírito Santo",
+   "Mato Grosso",
+   "Mato Grosso do Sul",
+   "Minas Gerais",
+   "Rio de Janeiro",
+   "Rio Grande do Norte",
+   "Rio Grande do Sul",
+   "Santa Catarina",
+   "São Paulo"
+  ]
+ },
+ {
+  "t": "As 10 capitais estaduais das regiões Norte e Centro-Oeste",
+  "cat": "Brasil",
+  "itens": [
+   "Manaus",
+   "Belém",
+   "Macapá",
+   "Boa Vista",
+   "Porto Velho",
+   "Rio Branco",
+   "Palmas",
+   "Cuiabá",
+   "Campo Grande",
+   "Goiânia"
+  ],
+  "nota": "Sem Brasília (capital federal)"
+ },
+ {
+  "t": "Os 10 estados das regiões Sul, Sudeste e Centro-Oeste",
+  "cat": "Brasil",
+  "itens": [
+   "Paraná",
+   "Santa Catarina",
+   "Rio Grande do Sul",
+   "São Paulo",
+   "Rio de Janeiro",
+   "Minas Gerais",
+   "Espírito Santo",
+   "Goiás",
+   "Mato Grosso",
+   "Mato Grosso do Sul"
+  ],
+  "nota": "Sem o Distrito Federal"
+ },
+ {
+  "t": "Os 10 estados das regiões Norte e Sul",
+  "cat": "Brasil",
+  "itens": [
+   "Acre",
+   "Amapá",
+   "Amazonas",
+   "Pará",
+   "Rondônia",
+   "Roraima",
+   "Tocantins",
+   "Paraná",
+   "Santa Catarina",
+   "Rio Grande do Sul"
+  ]
+ },
+ {
+  "t": "As 10 capitais estaduais mais ao norte do Brasil",
+  "cat": "Brasil",
+  "itens": [
+   "Boa Vista",
+   "Macapá",
+   "Belém",
+   "São Luís",
+   "Manaus",
+   "Fortaleza",
+   "Teresina",
+   "Natal",
+   "João Pessoa",
+   "Recife"
+  ],
+  "nota": "Pela latitude; a 11ª é Porto Velho"
+ },
+ {
+  "t": "As 10 capitais mais ao sul do Brasil (incluindo Brasília)",
+  "cat": "Brasil",
+  "itens": [
+   "Porto Alegre",
+   "Florianópolis",
+   "Curitiba",
+   "São Paulo",
+   "Rio de Janeiro",
+   "Campo Grande",
+   "Vitória",
+   "Belo Horizonte",
+   "Goiânia",
+   "Brasília"
+  ],
+  "nota": "Pela latitude; a 11ª é Cuiabá"
+ },
+ {
+  "t": "As 10 capitais estaduais mais a leste do Brasil",
+  "cat": "Brasil",
+  "itens": [
+   "João Pessoa",
+   "Recife",
+   "Natal",
+   "Maceió",
+   "Aracaju",
+   "Salvador",
+   "Fortaleza",
+   "Vitória",
+   "Teresina",
+   "Rio de Janeiro"
+  ],
+  "nota": "Pela longitude; a 11ª é Belo Horizonte"
+ },
+ {
+  "t": "Os 10 primeiros livros do Antigo Testamento",
+  "cat": "Língua e livros",
+  "itens": [
+   "Gênesis",
+   "Êxodo",
+   "Levítico",
+   "Números",
+   "Deuteronômio",
+   "Josué",
+   "Juízes",
+   "Rute",
+   "1 Samuel",
+   "2 Samuel"
+  ]
+ },
+ {
+  "t": "Os livros do Antigo Testamento do 11º ao 20º (Bíblia protestante)",
+  "cat": "Língua e livros",
+  "itens": [
+   "1 Reis",
+   "2 Reis",
+   "1 Crônicas",
+   "2 Crônicas",
+   "Esdras",
+   "Neemias",
+   "Ester",
+   "Jó",
+   "Salmos",
+   "Provérbios"
+  ],
+  "nota": "Na Bíblia católica entram Tobias e Judite"
+ },
+ {
+  "t": "Os livros do Antigo Testamento do 21º ao 30º (Bíblia protestante)",
+  "cat": "Língua e livros",
+  "itens": [
+   "Eclesiastes",
+   "Cantares/Cântico dos Cânticos",
+   "Isaías",
+   "Jeremias",
+   "Lamentações",
+   "Ezequiel",
+   "Daniel",
+   "Oseias",
+   "Joel",
+   "Amós"
+  ]
+ },
+ {
+  "t": "Os 10 últimos livros do Antigo Testamento",
+  "cat": "Língua e livros",
+  "itens": [
+   "Amós",
+   "Obadias/Abdias",
+   "Jonas",
+   "Miqueias",
+   "Naum",
+   "Habacuque",
+   "Sofonias",
+   "Ageu",
+   "Zacarias",
+   "Malaquias"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros livros do Novo Testamento",
+  "cat": "Língua e livros",
+  "itens": [
+   "Mateus",
+   "Marcos",
+   "Lucas",
+   "João",
+   "Atos dos Apóstolos",
+   "Romanos",
+   "1 Coríntios",
+   "2 Coríntios",
+   "Gálatas",
+   "Efésios"
+  ]
+ },
+ {
+  "t": "Os 10 últimos livros do Novo Testamento",
+  "cat": "Língua e livros",
+  "itens": [
+   "Filemom",
+   "Hebreus",
+   "Tiago",
+   "1 Pedro",
+   "2 Pedro",
+   "1 João",
+   "2 João",
+   "3 João",
+   "Judas",
+   "Apocalipse"
+  ]
+ },
+ {
+  "t": "As 10 pragas do Egito, na ordem do Êxodo",
+  "cat": "Língua e livros",
+  "itens": [
+   "Água em sangue",
+   "Rãs",
+   "Piolhos/mosquitos",
+   "Moscas",
+   "Peste nos animais",
+   "Úlceras/feridas",
+   "Granizo",
+   "Gafanhotos",
+   "Trevas",
+   "Morte dos primogênitos"
+  ]
+ },
+ {
+  "t": "As 10 gerações de Adão a Noé, segundo Gênesis 5",
+  "cat": "Língua e livros",
+  "itens": [
+   "Adão",
+   "Sete",
+   "Enos",
+   "Cainã",
+   "Maalalel",
+   "Jarede",
+   "Enoque",
+   "Metusalém",
+   "Lameque",
+   "Noé"
+  ]
+ },
+ {
+  "t": "As 10 gerações de Sem a Abraão, segundo Gênesis 11",
+  "cat": "Língua e livros",
+  "itens": [
+   "Sem",
+   "Arfaxade",
+   "Salá",
+   "Héber",
+   "Pelegue",
+   "Reú",
+   "Serugue",
+   "Naor",
+   "Terá",
+   "Abraão/Abrão"
+  ]
+ },
+ {
+  "t": "Os 10 filhos de Jacó, tirando José e Benjamim",
+  "cat": "Língua e livros",
+  "itens": [
+   "Rúben",
+   "Simeão",
+   "Levi",
+   "Judá",
+   "Dã",
+   "Naftali",
+   "Gade",
+   "Aser",
+   "Issacar",
+   "Zebulom"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 1905 a 1915",
+  "cat": "Língua e livros",
+  "itens": [
+   "Henryk Sienkiewicz",
+   "Giosuè Carducci",
+   "Rudyard Kipling",
+   "Rudolf Eucken",
+   "Selma Lagerlöf",
+   "Paul Heyse",
+   "Maurice Maeterlinck",
+   "Gerhart Hauptmann",
+   "Rabindranath Tagore",
+   "Romain Rolland"
+  ],
+  "nota": "Não houve prêmio em 1914"
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 1920 a 1929",
+  "cat": "Língua e livros",
+  "itens": [
+   "Knut Hamsun",
+   "Anatole France",
+   "Jacinto Benavente",
+   "W. B. Yeats",
+   "Władysław Reymont",
+   "George Bernard Shaw",
+   "Grazia Deledda",
+   "Henri Bergson",
+   "Sigrid Undset",
+   "Thomas Mann"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 1930 a 1944",
+  "cat": "Língua e livros",
+  "itens": [
+   "Sinclair Lewis",
+   "Erik Axel Karlfeldt",
+   "John Galsworthy",
+   "Ivan Bunin",
+   "Luigi Pirandello",
+   "Eugene O'Neill",
+   "Roger Martin du Gard",
+   "Pearl S. Buck",
+   "Frans Eemil Sillanpää",
+   "Johannes V. Jensen"
+  ],
+  "nota": "Sem prêmio em 1935 e de 1940 a 1943"
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 1945 a 1954",
+  "cat": "Língua e livros",
+  "itens": [
+   "Gabriela Mistral",
+   "Hermann Hesse",
+   "André Gide",
+   "T. S. Eliot",
+   "William Faulkner",
+   "Bertrand Russell",
+   "Pär Lagerkvist",
+   "François Mauriac",
+   "Winston Churchill",
+   "Ernest Hemingway"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 1955 a 1964",
+  "cat": "Língua e livros",
+  "itens": [
+   "Halldór Laxness",
+   "Juan Ramón Jiménez",
+   "Albert Camus",
+   "Boris Pasternak",
+   "Salvatore Quasimodo",
+   "Saint-John Perse",
+   "Ivo Andrić",
+   "John Steinbeck",
+   "Giorgos Seferis",
+   "Jean-Paul Sartre"
+  ]
+ },
+ {
+  "t": "Os 10 premiados com o Nobel de Literatura de 1965 a 1973",
+  "cat": "Língua e livros",
+  "itens": [
+   "Mikhail Sholokhov",
+   "Shmuel Yosef Agnon",
+   "Nelly Sachs",
+   "Miguel Ángel Asturias",
+   "Yasunari Kawabata",
+   "Samuel Beckett",
+   "Aleksandr Soljenítsin",
+   "Pablo Neruda",
+   "Heinrich Böll",
+   "Patrick White"
+  ],
+  "nota": "Em 1966 o prêmio foi dividido entre Agnon e Sachs"
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 1975 a 1984",
+  "cat": "Língua e livros",
+  "itens": [
+   "Eugenio Montale",
+   "Saul Bellow",
+   "Vicente Aleixandre",
+   "Isaac Bashevis Singer",
+   "Odysseas Elytis",
+   "Czesław Miłosz",
+   "Elias Canetti",
+   "Gabriel García Márquez",
+   "William Golding",
+   "Jaroslav Seifert"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 1985 a 1994",
+  "cat": "Língua e livros",
+  "itens": [
+   "Claude Simon",
+   "Wole Soyinka",
+   "Joseph Brodsky",
+   "Naguib Mahfouz",
+   "Camilo José Cela",
+   "Octavio Paz",
+   "Nadine Gordimer",
+   "Derek Walcott",
+   "Toni Morrison",
+   "Kenzaburo Oe"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 1995 a 2004",
+  "cat": "Língua e livros",
+  "itens": [
+   "Seamus Heaney",
+   "Wisława Szymborska",
+   "Dario Fo",
+   "José Saramago",
+   "Günter Grass",
+   "Gao Xingjian",
+   "V. S. Naipaul",
+   "Imre Kertész",
+   "J. M. Coetzee",
+   "Elfriede Jelinek"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 2005 a 2014",
+  "cat": "Língua e livros",
+  "itens": [
+   "Harold Pinter",
+   "Orhan Pamuk",
+   "Doris Lessing",
+   "J. M. G. Le Clézio",
+   "Herta Müller",
+   "Mario Vargas Llosa",
+   "Tomas Tranströmer",
+   "Mo Yan",
+   "Alice Munro",
+   "Patrick Modiano"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Nobel de Literatura de 2015 a 2024",
+  "cat": "Língua e livros",
+  "itens": [
+   "Svetlana Alexievich",
+   "Bob Dylan",
+   "Kazuo Ishiguro",
+   "Olga Tokarczuk",
+   "Peter Handke",
+   "Louise Glück",
+   "Abdulrazak Gurnah",
+   "Annie Ernaux",
+   "Jon Fosse",
+   "Han Kang"
+  ],
+  "nota": "Os prêmios de 2018 e 2019 foram anunciados juntos em 2019"
+ },
+ {
+  "t": "As 10 primeiras mulheres a ganhar o Nobel de Literatura",
+  "cat": "Língua e livros",
+  "itens": [
+   "Selma Lagerlöf",
+   "Grazia Deledda",
+   "Sigrid Undset",
+   "Pearl S. Buck",
+   "Gabriela Mistral",
+   "Nelly Sachs",
+   "Nadine Gordimer",
+   "Toni Morrison",
+   "Wisława Szymborska",
+   "Elfriede Jelinek"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros vencedores do Prêmio Camões (1989 a 1998)",
+  "cat": "Língua e livros",
+  "itens": [
+   "Miguel Torga",
+   "João Cabral de Melo Neto",
+   "José Craveirinha",
+   "Vergílio Ferreira",
+   "Rachel de Queiroz",
+   "Jorge Amado",
+   "José Saramago",
+   "Eduardo Lourenço",
+   "Pepetela",
+   "Antonio Candido"
+  ]
+ },
+ {
+  "t": "Os 10 vencedores do Prêmio Camões de 2000 a 2009",
+  "cat": "Língua e livros",
+  "itens": [
+   "Autran Dourado",
+   "Eugénio de Andrade",
+   "Maria Velho da Costa",
+   "Rubem Fonseca",
+   "Agustina Bessa-Luís",
+   "Lygia Fagundes Telles",
+   "José Luandino Vieira",
+   "António Lobo Antunes",
+   "João Ubaldo Ribeiro",
+   "Arménio Vieira"
+  ],
+  "nota": "Luandino Vieira recusou o prêmio em 2006"
+ },
+ {
+  "t": "Os 10 vencedores do Prêmio Camões de 2010 a 2019",
+  "cat": "Língua e livros",
+  "itens": [
+   "Ferreira Gullar",
+   "Manuel António Pina",
+   "Dalton Trevisan",
+   "Mia Couto",
+   "Alberto da Costa e Silva",
+   "Hélia Correia",
+   "Raduan Nassar",
+   "Manuel Alegre",
+   "Germano Almeida",
+   "Chico Buarque"
+  ]
+ },
+ {
+  "t": "As 10 peças históricas de Shakespeare no Primeiro Fólio",
+  "cat": "Língua e livros",
+  "itens": [
+   "Rei João",
+   "Ricardo II",
+   "Henrique IV, Parte 1",
+   "Henrique IV, Parte 2",
+   "Henrique V",
+   "Henrique VI, Parte 1",
+   "Henrique VI, Parte 2",
+   "Henrique VI, Parte 3",
+   "Ricardo III",
+   "Henrique VIII"
+  ]
+ },
+ {
+  "t": "As 10 línguas mais faladas do mundo, contando nativos e não nativos",
+  "cat": "Língua e livros",
+  "itens": [
+   "Inglês",
+   "Mandarim",
+   "Hindi",
+   "Espanhol",
+   "Francês",
+   "Árabe",
+   "Bengali",
+   "Russo",
+   "Português",
+   "Urdu"
+  ],
+  "nota": "Ethnologue 2022"
+ },
+ {
+  "t": "As 10 classes de palavras da gramática portuguesa",
+  "cat": "Língua e livros",
+  "itens": [
+   "Substantivo",
+   "Artigo",
+   "Adjetivo",
+   "Numeral",
+   "Pronome",
+   "Verbo",
+   "Advérbio",
+   "Preposição",
+   "Conjunção",
+   "Interjeição"
+  ]
+ },
+ {
+  "t": "As 10 últimas letras do alfabeto grego",
+  "cat": "Língua e livros",
+  "itens": [
+   "Ômicron",
+   "Pi",
+   "Rô",
+   "Sigma",
+   "Tau",
+   "Ípsilon/Úpsilon",
+   "Fi",
+   "Qui",
+   "Psi",
+   "Ômega"
+  ]
+ },
+ {
+  "t": "As 10 primeiras letras do alfabeto hebraico",
+  "cat": "Língua e livros",
+  "itens": [
+   "Álef",
+   "Bet",
+   "Guímel",
+   "Dálet",
+   "Hê",
+   "Vav",
+   "Záin",
+   "Het/Chet",
+   "Tet",
+   "Iud/Yod"
+  ]
+ },
+ {
+  "t": "As 10 palavras mais usadas da língua inglesa",
+  "cat": "Língua e livros",
+  "itens": [
+   "the",
+   "be",
+   "to",
+   "of",
+   "and",
+   "a",
+   "in",
+   "that",
+   "have",
+   "I"
+  ],
+  "nota": "Oxford English Corpus"
+ },
+ {
+  "t": "Os 10 primeiros livros da série Diário de um Banana",
+  "cat": "Língua e livros",
+  "itens": [
+   "Diário de um Banana",
+   "Rodrick é o Cara",
+   "A Gota d'Água",
+   "Dias de Cão",
+   "A Verdade Nua e Crua",
+   "Casa dos Horrores",
+   "Segurando Vela",
+   "Maré de Azar",
+   "Caindo na Estrada",
+   "Bons Tempos"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros álbuns de Asterix",
+  "cat": "Língua e livros",
+  "itens": [
+   "Asterix, o Gaulês",
+   "A Foice de Ouro",
+   "Asterix e os Godos",
+   "Asterix Gladiador",
+   "A Volta da Gália/Volta à Gália",
+   "Asterix e Cleópatra",
+   "O Combate dos Chefes",
+   "Asterix entre os Bretões",
+   "Asterix e os Normandos",
+   "Asterix Legionário"
+  ]
+ },
+ {
+  "t": "Os álbuns de Asterix do 11º ao 20º",
+  "cat": "Língua e livros",
+  "itens": [
+   "O Escudo Arverno",
+   "Asterix nos Jogos Olímpicos",
+   "Asterix e o Caldeirão",
+   "Asterix na Hispânia/Espanha",
+   "A Cizânia",
+   "Asterix entre os Helvécios/na Suíça",
+   "A Residência dos Deuses",
+   "Os Louros de César",
+   "O Adivinho",
+   "Asterix na Córsega"
+  ]
+ },
+ {
+  "t": "Os álbuns de Asterix do 21º ao 30º",
+  "cat": "Língua e livros",
+  "itens": [
+   "O Presente de César",
+   "A Grande Travessia",
+   "Obelix e Companhia",
+   "Asterix entre os Belgas",
+   "O Grande Fosso",
+   "A Odisseia de Asterix",
+   "O Filho de Asterix",
+   "Asterix na Índia/No Reino dos Marajás",
+   "A Rosa e o Gládio",
+   "A Galera de Obelix"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros álbuns de Tintim",
+  "cat": "Língua e livros",
+  "itens": [
+   "Tintim no País dos Sovietes",
+   "Tintim no Congo",
+   "Tintim na América",
+   "Os Charutos do Faraó",
+   "O Lótus Azul",
+   "A Orelha Quebrada",
+   "A Ilha Negra",
+   "O Cetro de Ottokar",
+   "O Caranguejo das Tenazes de Ouro",
+   "A Estrela Misteriosa"
+  ]
+ },
+ {
+  "t": "Os álbuns de Tintim do 11º ao 20º",
+  "cat": "Língua e livros",
+  "itens": [
+   "O Segredo do Licorne",
+   "O Tesouro de Rackham, o Terrível",
+   "As 7 Bolas de Cristal",
+   "O Templo do Sol",
+   "Tintim no País do Ouro Negro",
+   "Rumo à Lua/Objetivo Lua",
+   "Explorando a Lua",
+   "O Caso Girassol",
+   "Perdidos no Mar/Carvão no Porão",
+   "Tintim no Tibete"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros romances de Agatha Christie",
+  "cat": "Língua e livros",
+  "itens": [
+   "O Misterioso Caso de Styles",
+   "O Inimigo Secreto/O Adversário Secreto",
+   "Assassinato no Campo de Golfe",
+   "O Homem do Terno Marrom",
+   "O Segredo de Chimneys",
+   "O Assassinato de Roger Ackroyd",
+   "Os Quatro Grandes",
+   "O Mistério do Trem Azul",
+   "O Mistério dos Sete Relógios",
+   "Assassinato na Casa do Pastor"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros livros de Desventuras em Série",
+  "cat": "Língua e livros",
+  "itens": [
+   "Mau Começo",
+   "A Sala dos Répteis",
+   "O Lago das Sanguessugas",
+   "Serraria Baixo-Astral",
+   "Inferno no Colégio Interno",
+   "O Elevador Ersatz",
+   "A Cidade Sinistra dos Corvos",
+   "O Hospital Hostil",
+   "O Espetáculo Carnívoro",
+   "O Escorregadio Declive"
+  ]
+ },
+ {
+  "t": "Os 10 países e territórios que têm o português como língua oficial",
+  "cat": "Língua e livros",
+  "itens": [
+   "Brasil",
+   "Portugal",
+   "Angola",
+   "Moçambique",
+   "Cabo Verde",
+   "Guiné-Bissau",
+   "São Tomé e Príncipe",
+   "Timor-Leste",
+   "Guiné Equatorial",
+   "Macau"
+  ],
+  "nota": "Macau é região administrativa da China"
+ },
+ {
+  "t": "Os números de 1 a 10 em inglês",
+  "cat": "Língua e livros",
+  "itens": [
+   "one",
+   "two",
+   "three",
+   "four",
+   "five",
+   "six",
+   "seven",
+   "eight",
+   "nine",
+   "ten"
+  ]
+ },
+ {
+  "t": "As dezenas de 10 a 100 em inglês",
+  "cat": "Língua e livros",
+  "itens": [
+   "ten",
+   "twenty",
+   "thirty",
+   "forty",
+   "fifty",
+   "sixty",
+   "seventy",
+   "eighty",
+   "ninety",
+   "one hundred"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros números ordinais em inglês",
+  "cat": "Língua e livros",
+  "itens": [
+   "first",
+   "second",
+   "third",
+   "fourth",
+   "fifth",
+   "sixth",
+   "seventh",
+   "eighth",
+   "ninth",
+   "tenth"
+  ]
+ },
+ {
+  "t": "Os 10 primeiros meses do ano em inglês",
+  "cat": "Língua e livros",
+  "itens": [
+   "January",
+   "February",
+   "March",
+   "April",
+   "May",
+   "June",
+   "July",
+   "August",
+   "September",
+   "October"
+  ]
+ },
+ {
+  "t": "Os números de 1 a 10 em espanhol",
+  "cat": "Língua e livros",
+  "itens": [
+   "uno",
+   "dos",
+   "tres",
+   "cuatro",
+   "cinco",
+   "seis",
+   "siete",
+   "ocho",
+   "nueve",
+   "diez"
+  ]
+ },
+ {
+  "t": "As dezenas de 10 a 100 em espanhol",
+  "cat": "Língua e livros",
+  "itens": [
+   "diez",
+   "veinte",
+   "treinta",
+   "cuarenta",
+   "cincuenta",
+   "sesenta",
+   "setenta",
+   "ochenta",
+   "noventa",
+   "cien"
+  ]
+ },
+ {
+  "t": "Os números de 1 a 10 em francês",
+  "cat": "Língua e livros",
+  "itens": [
+   "un",
+   "deux",
+   "trois",
+   "quatre",
+   "cinq",
+   "six",
+   "sept",
+   "huit",
+   "neuf",
+   "dix"
+  ]
+ },
+ {
+  "t": "As dezenas de 10 a 100 em francês",
+  "cat": "Língua e livros",
+  "itens": [
+   "dix",
+   "vingt",
+   "trente",
+   "quarante",
+   "cinquante",
+   "soixante",
+   "soixante-dix",
+   "quatre-vingts",
+   "quatre-vingt-dix",
+   "cent"
+  ],
+  "nota": "Forma da França (não septante/huitante/nonante)"
+ },
+ {
+  "t": "Os números de 1 a 10 em italiano",
+  "cat": "Língua e livros",
+  "itens": [
+   "uno",
+   "due",
+   "tre",
+   "quattro",
+   "cinque",
+   "sei",
+   "sette",
+   "otto",
+   "nove",
+   "dieci"
+  ]
+ },
+ {
+  "t": "Os números de 1 a 10 em alemão",
+  "cat": "Língua e livros",
+  "itens": [
+   "eins",
+   "zwei",
+   "drei",
+   "vier",
+   "fünf",
+   "sechs",
+   "sieben",
+   "acht",
+   "neun",
+   "zehn"
+  ]
+ },
+ {
+  "t": "Os números de 1 a 10 em japonês",
+  "cat": "Língua e livros",
+  "itens": [
+   "ichi",
+   "ni",
+   "san",
+   "shi/yon",
+   "go",
+   "roku",
+   "shichi/nana",
+   "hachi",
+   "kyū/ku",
+   "jū"
+  ]
+ },
+ {
+  "t": "Os números de 1 a 10 em latim",
+  "cat": "Língua e livros",
+  "itens": [
+   "unus",
+   "duo",
+   "tres",
+   "quattuor",
+   "quinque",
+   "sex",
+   "septem",
+   "octo",
+   "novem",
+   "decem"
+  ]
+ },
+ {
+  "t": "Os números de 1 a 10 em mandarim",
+  "cat": "Língua e livros",
+  "itens": [
+   "yī",
+   "èr",
+   "sān",
+   "sì",
+   "wǔ",
+   "liù",
+   "qī",
+   "bā",
+   "jiǔ",
+   "shí"
+  ]
+ },
+ {
+  "t": "Os números de 1 a 10 em russo",
+  "cat": "Língua e livros",
+  "itens": [
+   "odin",
+   "dva",
+   "tri",
+   "chetyre",
+   "pyat",
+   "shest",
+   "sem",
+   "vosem",
+   "devyat",
+   "desyat"
+  ],
+  "nota": "Transliteração; aceite grafias aproximadas"
+ },
+ {
+  "t": "Os números de 1 a 10 em coreano (sistema sino-coreano)",
+  "cat": "Língua e livros",
+  "itens": [
+   "il",
+   "i",
+   "sam",
+   "sa",
+   "o",
+   "yuk",
+   "chil",
+   "pal",
+   "gu",
+   "sip"
+  ],
+  "nota": "Não vale o sistema nativo (hana, dul...)"
+ },
+ {
+  "t": "As 10 culturas agrícolas mais produzidas no mundo, em toneladas",
+  "cat": "Comida e corpo",
+  "itens": [
+   "Cana-de-açúcar",
+   "Milho",
+   "Arroz",
+   "Trigo",
+   "Dendê/óleo de palma (fruto)",
+   "Batata",
+   "Soja",
+   "Mandioca",
+   "Beterraba-sacarina",
+   "Tomate"
+  ],
+  "nota": "FAO 2021; sem categorias genéricas"
+ },
+ {
+  "t": "Os 10 primeiros pares de nervos cranianos",
+  "cat": "Comida e corpo",
+  "itens": [
+   "Olfatório",
+   "Óptico",
+   "Oculomotor",
+   "Troclear",
+   "Trigêmeo",
+   "Abducente",
+   "Facial",
+   "Vestibulococlear",
+   "Glossofaríngeo",
+   "Vago"
+  ],
+  "nota": "Do I ao X; faltam acessório e hipoglosso"
+ },
+ {
+  "t": "As 10 maiores causas de morte no mundo (OMS, 2019)",
+  "cat": "Comida e corpo",
+  "itens": [
+   "Doença isquêmica do coração/infarto",
+   "AVC/derrame",
+   "DPOC",
+   "Infecções respiratórias/pneumonia",
+   "Complicações neonatais",
+   "Câncer de pulmão/traqueia/brônquios",
+   "Alzheimer e outras demências",
+   "Doenças diarreicas",
+   "Diabetes",
+   "Doenças renais"
+  ],
+  "nota": "OMS, Global Health Estimates 2019"
+ },
+ {
+  "t": "Os 10 tipos de câncer mais diagnosticados no mundo (2020)",
+  "cat": "Comida e corpo",
+  "itens": [
+   "Mama",
+   "Pulmão",
+   "Colorretal/intestino",
+   "Próstata",
+   "Estômago",
+   "Fígado",
+   "Colo do útero",
+   "Esôfago",
+   "Tireoide",
+   "Bexiga"
+  ],
+  "nota": "GLOBOCAN 2020, sem câncer de pele não melanoma"
+ },
+ {
+  "t": "Os 10 tipos de câncer que mais mataram no mundo (2020)",
+  "cat": "Comida e corpo",
+  "itens": [
+   "Pulmão",
+   "Colorretal/intestino",
+   "Fígado",
+   "Estômago",
+   "Mama",
+   "Esôfago",
+   "Pâncreas",
+   "Próstata",
+   "Colo do útero",
+   "Leucemia"
+  ],
+  "nota": "GLOBOCAN 2020"
+ },
+ {
+  "t": "Os 10 maiores produtores de vinho do mundo (2022)",
+  "cat": "Comida e corpo",
+  "itens": [
+   "Itália",
+   "França",
+   "Espanha",
+   "Estados Unidos",
+   "Austrália",
+   "Chile",
+   "Argentina",
+   "África do Sul",
+   "Alemanha",
+   "Portugal"
+  ],
+  "nota": "OIV 2022"
+ },
+ {
+  "t": "Os 10 elementos químicos mais abundantes no corpo humano (em massa)",
+  "cat": "Comida e corpo",
+  "itens": [
+   "Oxigênio",
+   "Carbono",
+   "Hidrogênio",
+   "Nitrogênio",
+   "Cálcio",
+   "Fósforo",
+   "Potássio",
+   "Enxofre",
+   "Sódio",
+   "Cloro"
+  ]
+ },
+ {
+  "t": "Os 10 itens obrigatórios da tabela nutricional no Brasil",
+  "cat": "Comida e corpo",
+  "itens": [
+   "Valor energético",
+   "Carboidratos",
+   "Açúcares totais",
+   "Açúcares adicionados",
+   "Proteínas",
+   "Gorduras totais",
+   "Gorduras saturadas",
+   "Gorduras trans",
+   "Fibras alimentares",
+   "Sódio"
+  ],
+  "nota": "Anvisa, RDC 429/2020"
+ },
+ {
   "t": "Os 10 primeiros codinomes de doces do Android",
   "cat": "Tecnologia",
   "itens": [
@@ -2530,23 +5694,6 @@
   ]
  },
  {
-  "t": "Os 10 primeiros campeões mundiais de xadrez",
-  "cat": "Jogos",
-  "itens": [
-   "Wilhelm Steinitz",
-   "Emanuel Lasker",
-   "José Raúl Capablanca",
-   "Alexander Alekhine",
-   "Max Euwe",
-   "Mikhail Botvinnik",
-   "Vasily Smyslov",
-   "Mikhail Tal",
-   "Tigran Petrosian",
-   "Boris Spassky"
-  ],
-  "nota": "De 1886 a 1969; Fischer foi o 11º"
- },
- {
   "t": "As 10 mãos do pôquer, da mais forte à mais fraca",
   "cat": "Jogos",
   "itens": [
@@ -3225,23 +6372,6 @@
    "Titã"
   ],
   "nota": "Mercúrio é menor que Ganimedes e Titã"
- },
- {
-  "t": "Os 10 primeiros homens a pisar na Lua",
-  "cat": "Recordes",
-  "itens": [
-   "Neil Armstrong",
-   "Buzz Aldrin",
-   "Pete Conrad",
-   "Alan Bean",
-   "Alan Shepard",
-   "Edgar Mitchell",
-   "David Scott",
-   "James Irwin",
-   "John Young",
-   "Charles Duke"
-  ],
-  "nota": "Apollo 11, 12, 14, 15 e 16"
  },
  {
   "t": "As 10 primeiras letras do alfabeto grego",
