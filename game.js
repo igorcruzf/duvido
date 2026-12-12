@@ -45,15 +45,15 @@
       this.rand = rand;
       let used = [];
       try {
-        used = JSON.parse((storage && storage.getItem('duvido:usadas')) || '[]');
+        used = JSON.parse((storage && storage.getItem('duvido:usadas2')) || '[]');
       } catch {
         used = [];
       }
       this.used = new Set(used.filter((i) => Number.isInteger(i) && i >= 0 && i < lists.length));
     }
-    /** Próxima lista (de uma das categorias, se pedir). */
-    draw(cats) {
-      const ok = (i) => !cats || !cats.length || cats.includes(this.lists[i].cat);
+    /** Próxima lista entre as que passam no filtro (assunto, nível). */
+    draw(filter) {
+      const ok = (i) => !filter || filter(this.lists[i]);
       let free = [];
       for (let i = 0; i < this.lists.length; i++) if (ok(i) && !this.used.has(i)) free.push(i);
       if (!free.length) {
@@ -63,7 +63,7 @@
       const i = free[Math.floor(this.rand() * free.length)];
       this.used.add(i);
       try {
-        if (this.storage) this.storage.setItem('duvido:usadas', JSON.stringify([...this.used]));
+        if (this.storage) this.storage.setItem('duvido:usadas2', JSON.stringify([...this.used]));
       } catch {
         /* sem espaço */
       }

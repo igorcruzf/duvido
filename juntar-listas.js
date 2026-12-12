@@ -12,9 +12,10 @@ for (const f of process.argv.slice(2)) {
       continue;
     }
     seen.add(key);
-    all.push({ t: l.t.trim(), cat: l.cat, itens: l.itens.map((x) => x.trim()), ...(l.nota ? { nota: l.nota.trim() } : {}) });
+    all.push({ ...(l.n ? { n: l.n } : {}), t: l.t.trim(), cat: l.cat, ...(l.nivel ? { nivel: l.nivel } : {}), itens: l.itens.map((x) => x.trim()), ...(l.nota ? { nota: l.nota.trim() } : {}) });
   }
 }
+all.sort((a, b) => (a.n || 0) - (b.n || 0));
 const out = `// Duvido — listas de 10. Gerado por juntar-listas.js; para corrigir uma lista, edite aqui mesmo.\nwindow.DUVIDO_LISTAS = ${JSON.stringify(all, null, 1)};\nif (typeof module !== 'undefined') module.exports = window.DUVIDO_LISTAS;\n`;
 fs.writeFileSync('listas.js', out.replace('window.DUVIDO_LISTAS', '(typeof window !== \'undefined\' ? window : globalThis).DUVIDO_LISTAS').replace('module.exports = window.DUVIDO_LISTAS', 'module.exports = globalThis.DUVIDO_LISTAS || window.DUVIDO_LISTAS'));
 console.log(all.length, 'listas');

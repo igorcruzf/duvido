@@ -4,7 +4,7 @@ const D = require('../game.js');
 const LISTAS = require('../listas.js');
 
 test('listas: 10 itens diferentes cada, títulos sem repetir', () => {
-  assert.ok(LISTAS.length >= 100);
+  assert.ok(LISTAS.length >= 240);
   assert.equal(new Set(LISTAS.map((l) => l.t.toLowerCase())).size, LISTAS.length);
   for (const l of LISTAS) {
     assert.equal(l.itens.length, 10, l.t);
@@ -31,8 +31,9 @@ test('baralho não repete até acabar e respeita o assunto', () => {
   const storage = { getItem: (k) => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, v) };
   const lists = [{ cat: 'A' }, { cat: 'A' }, { cat: 'B' }];
   const d = new D.Deck(lists, storage);
-  const a = [d.draw(['A']), d.draw(['A'])];
+  const A = (l) => l.cat === 'A';
+  const a = [d.draw(A), d.draw(A)];
   assert.deepEqual(a.sort(), [0, 1]);
-  assert.equal(d.draw(['B']), 2);
-  assert.ok([0, 1].includes(new D.Deck(lists, storage).draw(['A'])), 'recomeça o assunto quando acaba');
+  assert.equal(d.draw((l) => l.cat === 'B'), 2);
+  assert.ok([0, 1].includes(new D.Deck(lists, storage).draw(A)), 'recomeça o assunto quando acaba');
 });
